@@ -1,0 +1,53 @@
+{
+  "name": "siemens-servo-mcp",
+  "version": "1.0.4",
+  "description": "MCP server: Siemens servo motor + SINAMICS drive + cable selection with full order numbers and USD reference prices",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "siemens",
+    "servo",
+    "sinamics",
+    "simotics",
+    "v90",
+    "s200",
+    "s210",
+    "s120",
+    "selection",
+    "sizing",
+    "1fl6",
+    "1fl2",
+    "1fk2",
+    "1fk7",
+    "1ft7",
+    "1ph8",
+    "automation",
+    "西门子伺服",
+    "伺服选型",
+    "伺服电机选型",
+    "西门子电机",
+    "选型计算"
+  ],
+  "license": "MIT",
+  "bin": {
+    "siemens-servo-mcp": "bin/siemens-servo-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "references/",
+    "server.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "type": "commonjs",
+  "mcpName": "io.github.limtech-dev/siemens-servo-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/limtech-dev/limtec-skills.git"
+  },
+  "author": "Lim-Tec (Beijing) Transmission Equipment Co., Ltd."
+}
